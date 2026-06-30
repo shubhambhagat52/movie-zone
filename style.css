@@ -1,0 +1,51 @@
+.body{
+  background-color: black;
+  color: white;
+}
+.container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+button{
+  font-weight: bold !important;
+}
+img{
+  height: 200px;
+  width: 200px;
+  border: 1px solid yellow;
+  border-radius: 10px;
+}
+.dom-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap : wrap;
+  text-align: center;
+  width:1300px;
+  margin: auto;
+  margin-top: 1.5rem;
+}
+.hover-effect{
+  padding: 10px;
+  display: flex;
+  text-align: center;
+  justify-items: center;
+  position: relative;
+  width:300px;
+  height:310px;
+  overflow: hidden;
+  transition: 0.7s ease;
+}
+.hover-effect img{
+  transition: transform 0.7s ease;
+  transform: translateZ(0);
+
+}
+.hover-effect:hover img{
+  transform: scale(1.1) translateZ(50px);
+}
+.main{
+  max-width:280px;
+}
